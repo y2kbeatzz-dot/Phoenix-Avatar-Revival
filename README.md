@@ -29,10 +29,19 @@ Upload a photo, find your style, and create an avatar that's yours. Start with t
 
 Choose a photo, customize your avatar and save it. No installation needed.
 
+## Latest update — December 11, 2026
+
+- Dismissible What's New panel that reopens when a new announcement version is published.
+- Animated menus, switches, sliders and quick tools.
+- Optional preview effects that do not alter exports.
+- Improved dropdown layout, classic color restoration and link-sharing descriptions.
+
 ## About the revival
 
 An independent fan-made revival inspired by the original Phoenix generator at phoenix.shdw.lol. The illustration renderer is a recreation, not the original tracing engine. Some original capabilities, including AI background removal, are not yet restored.
 
-Maintained by **Ksyusha**.
+Phoenix Avatar Revival is an independent project by **Ksyusha (Ксюша)**.
+
+Original Phoenix generator credit: [phoenix.shdw.lol](https://phoenix.shdw.lol/).
 
 [Share feedback or report a bug](https://github.com/y2kbeatzz-dot/Phoenix-Avatar-Revival/issues)
