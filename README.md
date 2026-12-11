@@ -1,14 +1,38 @@
-# Phoenix Avatar Revival
+<div align="center">
 
-[**Open the avatar editor**](https://y2kbeatzz-dot.github.io/Phoenix-Avatar-Revival/)
+# 🔥 Phoenix Avatar Revival
 
-The link above becomes available when GitHub Pages is enabled. An independent Phoenix-inspired avatar editor with local image processing and PNG export up to 4096 × 4096.
+**A classic avatar style. A new beginning.**
 
-## Run locally
-Download this repository as a ZIP and open `index.html` in your browser.
+Turn your photos into striking red-and-white illustrations, inspired by the original Phoenix avatar generator.
 
-## Hosting
-In repository Settings → Pages, select Deploy from a branch, `main`, `/ (root)`, then Save.
+[![Launch Phoenix](https://img.shields.io/badge/LAUNCH-PHOENIX-BD3925?style=for-the-badge)](https://y2kbeatzz-dot.github.io/Phoenix-Avatar-Revival/)
 
-## Credits
-Inspired by the original Phoenix avatar generator at phoenix.shdw.lol. This independent implementation is not affiliated with the original creator.
+Free • Browser-based • No account required
+
+</div>
+
+## Phoenix is back, reimagined
+
+Upload a photo, find your style, and create an avatar that's yours. Start with the classic circular Phoenix look or customize every detail.
+
+## Make it yours
+
+- Classic red-and-white illustration with adjustable shadows and lines
+- Custom colors, radar grid and circular crop
+- Zoom and image positioning
+- Dark, light and OLED interface themes
+- PNG, JPEG and WebP export options up to 4096 × 4096
+- Local image processing — your photos stay in your browser
+
+## [Launch the avatar studio →](https://y2kbeatzz-dot.github.io/Phoenix-Avatar-Revival/)
+
+Choose a photo, customize your avatar and save it. No installation needed.
+
+## About the revival
+
+An independent fan-made revival inspired by the original Phoenix generator at phoenix.shdw.lol. The illustration renderer is a recreation, not the original tracing engine. Some original capabilities, including AI background removal, are not yet restored.
+
+Maintained by **Ksyusha**.
+
+[Share feedback or report a bug](https://github.com/y2kbeatzz-dot/Phoenix-Avatar-Revival/issues)
